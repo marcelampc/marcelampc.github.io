@@ -163,6 +163,93 @@ A.class2:active {text-decoration: none; color: var(--sidebar-fg);}
 #sideNav .navbar-nav .nav-item.active .nav-link {
   opacity: 1; }
 
+/* ---------- Mobile top bar ---------- */
+
+.toggler-bar {
+  display: block;
+  width: 22px;
+  height: 2px;
+  margin: 5px auto;
+  border-radius: 2px;
+  background: var(--sidebar-fg);
+  transition: transform .25s ease, opacity .2s ease; }
+
+@media (max-width: 991.98px) {
+  body {
+    padding-top: 64px; }
+
+  #sideNav {
+    min-height: 64px;
+    padding: .6rem 1rem;
+    justify-content: center;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25); }
+
+  #sideNav .navbar-brand {
+    margin: 0 auto;
+    padding: 0; }
+
+  .brand-mobile {
+    align-items: center;
+    gap: .6rem; }
+
+  .brand-avatar {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border: 2px solid rgba(255, 255, 255, 0.6); }
+
+  .brand-name {
+    font-family: 'Saira Extra Condensed', serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    line-height: 1; }
+
+  #sideNav .navbar-toggler {
+    position: absolute;
+    right: .75rem;
+    top: 12px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    transition: background .2s ease; }
+  #sideNav .navbar-toggler:hover,
+  #sideNav .navbar-toggler:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.15); }
+
+  /* Morph hamburger into an X when open */
+  #sideNav .navbar-toggler[aria-expanded="true"] .toggler-bar:nth-child(1) {
+    transform: translateY(7px) rotate(45deg); }
+  #sideNav .navbar-toggler[aria-expanded="true"] .toggler-bar:nth-child(2) {
+    opacity: 0; }
+  #sideNav .navbar-toggler[aria-expanded="true"] .toggler-bar:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg); }
+
+  #sideNav .navbar-collapse {
+    width: 100%; }
+  #sideNav .navbar-collapse .navbar-nav {
+    margin-top: .6rem;
+    padding: .6rem 0 .3rem;
+    border-top: 1px solid var(--sidebar-divider);
+    align-items: center; }
+  #sideNav .navbar-nav .nav-item {
+    width: 100%;
+    max-width: 16rem;
+    text-align: center; }
+  #sideNav .navbar-nav .nav-item .nav-link {
+    padding: .6rem 1rem;
+    margin: .15rem 0;
+    color: var(--sidebar-fg);
+    border-radius: 999px;
+    font-size: .95rem; }
+  #sideNav .navbar-nav .nav-item.active .nav-link {
+    background: rgba(255, 255, 255, 0.18); }
+}
+
 @media (min-width: 992px) {
   #sideNav {
     text-align: center;
