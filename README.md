@@ -1,7 +1,27 @@
-# [Start Bootstrap - Resume](https://startbootstrap.com/template-overviews/resume/)
+# marcelampc.github.io
 
-[Resume](https://startbootstrap.com/template-overviews/resume/) is a resume and CV theme for [Bootstrap](http://getbootstrap.com/) created by [Start Bootstrap](http://startbootstrap.com/). This theme features a fixed sidebar with content sections to build a simple, yet elegant resume.
+Personal website of [Marcela Carvalho](https://marcelampc.github.io) — Computer Vision & Machine Learning Engineer.
 
-## Copyright and License
+Static HTML/CSS/JS, no build step. Served directly by GitHub Pages from `master`.
 
-Copyright 2013-2017 Blackrock Digital LLC. Code released under the [MIT](https://github.com/BlackrockDigital/startbootstrap-resume/blob/gh-pages/LICENSE) license.
+## Structure
+
+- `index.html` — home page
+- `publications/` — papers
+- `cv/` — curriculum vitae
+- `css/`, `js/`, `vendor/` — styles, scripts, third-party assets
+- `material/` — downloadable PDFs (slides, posters, CV)
+
+## Local preview
+
+Any static file server works, e.g.:
+
+```sh
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000`.
+
+## Credits
+
+Built on top of the [Start Bootstrap Resume](https://startbootstrap.com/template-overviews/resume/) theme. See [LICENSE](LICENSE) (MIT).
