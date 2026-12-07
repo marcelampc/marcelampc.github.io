@@ -224,3 +224,14 @@ a {
   background-color: lightblue;
   margin-top: 20px;
 }
+
+@media print {
+  #sideNav, .no-print {
+    display: none !important; }
+  body {
+    width: auto;
+    padding: 0 !important; }
+  section.resume-section {
+    min-height: 0 !important;
+    border-bottom: none; }
+}
