@@ -69,27 +69,30 @@ h6{
 
 h6 a:link{color:#ffffff}
 
-bib {color:rgb(102, 130, 223);}
-bib:link {text-decoration: none;rgb(49, 49, 187);}
-bib:visited {text-decoration: none; rgb(49, 49, 187);}
-bib:hover {text-decoration: underline; rgb(49, 49, 187); cursor: pointer;}
-bib:active {text-decoration: none; rgb(49, 49, 187);}
+button.class3 {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: rgb(102, 130, 223);
+}
+button.class3:hover {text-decoration: underline; color: rgb(49, 49, 187); cursor: pointer;}
 
 A.class1 {color:rgb(102, 130, 223);}
-A.class1:link {text-decoration: none;rgb(49, 49, 187);}
-A.class1:visited {text-decoration: none; rgb(49, 49, 187);}
-A.class1:hover {text-decoration: underline; rgb(49, 49, 187);}
-A.class1:active {text-decoration: none; rgb(49, 49, 187);}
+A.class1:link {text-decoration: none; color: rgb(49, 49, 187);}
+A.class1:visited {text-decoration: none; color: rgb(49, 49, 187);}
+A.class1:hover {text-decoration: underline; color: rgb(49, 49, 187);}
+A.class1:active {text-decoration: none; color: rgb(49, 49, 187);}
 
 
 A.class2 {color:rgb(255, 255, 255);}
-A.class2:link {text-decoration: none; rgb(255, 255, 255);}
-A.class2:visited {text-decoration: none; rgb(255, 255, 255);}
-A.class2:hover {text-decoration: underline; rgb(255, 255, 255);}
-A.class2:active {text-decoration: none; rgb(255, 255, 255);}
+A.class2:link {text-decoration: none; color: rgb(255, 255, 255);}
+A.class2:visited {text-decoration: none; color: rgb(255, 255, 255);}
+A.class2:hover {text-decoration: underline; color: rgb(255, 255, 255);}
+A.class2:active {text-decoration: none; color: rgb(255, 255, 255);}
 
 .responsive {
-  width: 100;
+  width: 100%;
   height: auto;
   display: block;
   vertical-align:bottom;
@@ -156,7 +159,7 @@ section.resume-section {
   padding-top: 5rem !important;
   padding-bottom: 5rem !important; }
   section.resume-section .resume-item .resume-date {
-    min-width: none; }
+    min-width: 0; }
 
 @media (min-width: 768px) {
   section.resume-section {
@@ -192,7 +195,7 @@ a {
     margin: 10px auto;
     background: #ffffff7e}
 
-  div.highlighter-rouge, figure.highlight {
+  div.highlight-rouge, figure.highlight {
     position: relative;
     margin-bottom: 1em;
     font-family: Monaco,Consolas,"Lucida Console",monospace;

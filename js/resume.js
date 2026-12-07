@@ -25,4 +25,15 @@
     target: '#sideNav'
   });
 
+  // Toggle a Bibtex entry's visibility; called from inline onclick
+  // attributes on the [Bibtex] buttons, so it must be global.
+  window.show_bib = function(id_name) {
+    var x = document.getElementById(id_name);
+    if (x.style.display === "none") {
+      x.style.display = "block";
+    } else {
+      x.style.display = "none";
+    }
+  };
+
 })(jQuery); // End of use strict
