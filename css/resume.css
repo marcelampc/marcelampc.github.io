@@ -7,35 +7,20 @@
 /* ---------- Design tokens ---------- */
 
 :root {
-  --accent: #af2338;
-  --accent-ink: #824027;
-  --accent-tint: rgba(175, 35, 56, 0.08);
-  --bg: #fdfbf8;
-  --fg: #3a3632;
-  --muted: #76706a;
-  --border: #e9e2d8;
-  --card-bg: #ffffff;
-  --card-border: #ece4d8;
-  --code-bg: #faf7f2;
+  --accent: #e8718a;
+  --accent-ink: #f4a4b4;
+  --accent-tint: rgba(232, 113, 138, 0.14);
+  --bg: #18151a;
+  --fg: #ece8e4;
+  --muted: #a39d96;
+  --border: #322d31;
+  --card-bg: #211d22;
+  --card-border: #342e32;
+  --code-bg: #1d191d;
   --sidebar-bg: var(--accent);
   --sidebar-fg: #ffffff;
   --sidebar-divider: rgba(255, 255, 255, 0.28);
   --sidebar-muted: rgba(255, 255, 255, 0.72);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --accent: #e8718a;
-    --accent-ink: #f4a4b4;
-    --accent-tint: rgba(232, 113, 138, 0.14);
-    --bg: #18151a;
-    --fg: #ece8e4;
-    --muted: #a39d96;
-    --border: #322d31;
-    --card-bg: #211d22;
-    --card-border: #342e32;
-    --code-bg: #1d191d;
-  }
 }
 
 body {
@@ -377,7 +362,7 @@ li.timeline-entry::before {
   transition: border-color .2s ease, box-shadow .2s ease; }
 .pub-card:hover {
   border-color: var(--accent);
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.06); }
+  box-shadow: 0 10px 26px var(--accent-tint); }
 
 .pub-title {
   margin-bottom: .35rem; }
